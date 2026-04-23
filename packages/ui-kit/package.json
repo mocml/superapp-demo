@@ -1,0 +1,21 @@
+{
+  "name": "@zalopay/ui-kit",
+  "version": "1.0.0",
+  "description": "Shared UI components for Zalopay Super App",
+  "main": "src/index.tsx", 
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.18.3",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "react": "19.2.3",
+    "react-native": "0.84.1"
+  }
+}

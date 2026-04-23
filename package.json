@@ -1,0 +1,23 @@
+{
+  "name": "zalopay",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "st": "pnpm --filter ShellApp start",
+    "as": "pnpm --filter ShellApp android",
+    "is": "pnpm --filter ShellApp ios",
+    
+    "ft": "pnpm --filter MiniFood start ",
+    "af": "pnpm --filter MiniFood android ",
+    "if": "pnpm --filter MiniFood ios "
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/react": "^19.2.14",
+    "@types/react-native": "^0.73.0",
+    "typescript": "^5.0.0"
+  }
+}

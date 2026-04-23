@@ -1,0 +1,51 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "commonjs",
+    "lib": [
+      "es6",
+      "es2017"
+    ],
+    "types": [
+      "node",
+      "react",
+      "react-native"
+    ],
+    "typeRoots": [
+      "./node_modules/@types"
+    ],
+    "jsx": "react-native",
+    "allowJs": true,
+    "strict": true,
+    "moduleResolution": "node",
+    "baseUrl": ".",
+    "paths": {
+      "@zalopay/ui-kit": [
+        "packages/ui-kit/src/index.tsx"
+      ],
+      "@zalopay/mini-food": [
+        "apps/MiniFood/App.tsx"
+      ],
+      "@zalopay/mini-food/*": [
+        "apps/MiniFood/*"
+      ]
+    },
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "noEmit": true,
+    "checkJs": false,
+    "maxNodeModuleJsDepth": 0
+  },
+  "exclude": [
+    "node_modules",
+    "**/node_modules/*",
+    "apps/*/android",
+    "apps/*/ios",
+    "apps/*/babel.config.js",
+    "apps/*/metro.config.js",
+    "apps/*/jest.config.js",
+    "apps/*/index.js"
+  ],
+}
